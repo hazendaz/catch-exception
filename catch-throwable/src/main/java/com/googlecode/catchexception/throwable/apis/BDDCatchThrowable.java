@@ -36,6 +36,12 @@ import com.googlecode.catchexception.throwable.ThrowingCallable;
 public class BDDCatchThrowable {
 
     /**
+     * Instantiates a new bdd catch throwable.
+     */
+    public BDDCatchThrowable() {
+    }
+
+    /**
      * When.
      *
      * @param actor

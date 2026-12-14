@@ -38,6 +38,12 @@ class CatchThrowableHamcrestMatchersTest {
     private final String expectedMessageJdk9on = "Index 9 out of bounds for length 9";
 
     /**
+     * Instantiates a new catch throwable hamcrest matchers test.
+     */
+    CatchThrowableHamcrestMatchersTest() {
+    }
+
+    /**
      * Setup.
      */
     @BeforeEach

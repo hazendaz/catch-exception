@@ -40,6 +40,12 @@ class CatchExceptionTest {
     private final String expectedMessageJdk9on = "Index 0 out of bounds for length 0";
 
     /**
+     * Instantiates a new catch exception test.
+     */
+    CatchExceptionTest() {
+    }
+
+    /**
      * Sets the up.
      */
     @BeforeEach

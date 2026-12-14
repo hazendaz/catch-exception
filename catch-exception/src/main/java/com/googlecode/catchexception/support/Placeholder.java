@@ -11,6 +11,12 @@ package com.googlecode.catchexception.support;
  */
 public class Placeholder {
 
+    /**
+     * Instantiates a new placeholder.
+     */
+    public Placeholder() {
+    }
+
     // Dummy placeholder to get around javadoc issues
 
 }

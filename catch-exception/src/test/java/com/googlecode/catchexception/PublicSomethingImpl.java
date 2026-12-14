@@ -11,6 +11,12 @@ package com.googlecode.catchexception;
  */
 public class PublicSomethingImpl implements Something {
 
+    /**
+     * Instantiates a new public something impl.
+     */
+    public PublicSomethingImpl() {
+    }
+
     @Override
     public void doNothing() {
         // Do nothing

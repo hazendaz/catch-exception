@@ -16,6 +16,12 @@ import org.junit.jupiter.api.Test;
 class ExceptionHolderTest {
 
     /**
+     * Instantiates a new exception holder test.
+     */
+    ExceptionHolderTest() {
+    }
+
+    /**
      * Caught exception is null.
      */
     @Test

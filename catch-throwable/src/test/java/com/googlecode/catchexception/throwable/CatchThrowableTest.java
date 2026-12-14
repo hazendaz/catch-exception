@@ -40,6 +40,12 @@ class CatchThrowableTest {
     private final String expectedMessageJdk9on = "Index 0 out of bounds for length 0";
 
     /**
+     * Instantiates a new catch throwable test.
+     */
+    CatchThrowableTest() {
+    }
+
+    /**
      * Sets the up.
      */
     @BeforeEach

@@ -20,6 +20,12 @@ import org.junit.jupiter.api.Test;
 class BDDCustomCatchExceptionTest {
 
     /**
+     * Instantiates a new bdd custom catch exception test.
+     */
+    BDDCustomCatchExceptionTest() {
+    }
+
+    /**
      * Custom exception.
      *
      * @throws Exception

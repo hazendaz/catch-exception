@@ -34,6 +34,12 @@ class CatchExceptionInConstructorTest {
     }
 
     /**
+     * Instantiates a new catch exception in constructor test.
+     */
+    CatchExceptionInConstructorTest() {
+    }
+
+    /**
      * Exception thrown in constructor.
      */
     @Test

@@ -33,6 +33,12 @@ class BDDCatchThrowableTest {
     private final String expectedMessageJdk9on500 = "Index 500 out of bounds for length 9";
 
     /**
+     * Instantiates a new bdd catch throwable test.
+     */
+    BDDCatchThrowableTest() {
+    }
+
+    /**
      * Then.
      */
     @SuppressWarnings("rawtypes")
