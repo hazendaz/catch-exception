@@ -18,6 +18,12 @@ import org.hamcrest.Matcher;
  */
 public class ExceptionNoCauseMatcher<T extends Exception> extends BaseMatcher<T> {
 
+    /**
+     * Instantiates a new exception no cause matcher.
+     */
+    public ExceptionNoCauseMatcher() {
+    }
+
     @Override
     public boolean matches(Object obj) {
         if (!(obj instanceof Exception)) {

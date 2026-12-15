@@ -14,6 +14,12 @@ import com.googlecode.catchexception.MyException;
 public class MyExceptionCustomAssertions extends BDDCatchException {
 
     /**
+     * Instantiates a new my exception custom assertions.
+     */
+    public MyExceptionCustomAssertions() {
+    }
+
+    /**
      * Then.
      *
      * @param actual
