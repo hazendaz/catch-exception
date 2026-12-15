@@ -14,6 +14,12 @@ import com.googlecode.catchexception.throwable.MyThrowable;
 public class MyThrowableCustomAssertions extends BDDCatchThrowable {
 
     /**
+     * Instantiates a new my throwable custom assertions.
+     */
+    public MyThrowableCustomAssertions() {
+    }
+
+    /**
      * Then.
      *
      * @param actual

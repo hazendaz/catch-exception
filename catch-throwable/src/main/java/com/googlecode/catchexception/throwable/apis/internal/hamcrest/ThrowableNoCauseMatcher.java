@@ -18,6 +18,12 @@ import org.hamcrest.Matcher;
  */
 public class ThrowableNoCauseMatcher<T extends Throwable> extends BaseMatcher<T> {
 
+    /**
+     * Instantiates a new throwable no cause matcher.
+     */
+    public ThrowableNoCauseMatcher() {
+    }
+
     @Override
     public boolean matches(Object obj) {
         if (!(obj instanceof Throwable)) {
