@@ -78,28 +78,46 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-first">Modifier and Type</div>
 <div class="table-header col-second">Method</div>
 <div class="table-header col-last">Description</div>
-<div class="col-first even-row-color"><code>static void</code></div>
-<div class="col-second even-row-color"><span class="type-name-label">CatchThrowable.</span><code><a href="../CatchThrowable.html#catchThrowable(com.googlecode.catchexception.throwable.ThrowingCallable)" class="member-name-link">catchThrowable</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor)</code></div>
+<div class="col-first even-row-color"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link">Throwable</a></code></div>
+<div class="col-second even-row-color"><span class="type-name-label">ThrowableCaptor.</span><code><a href="../ThrowableCaptor.html#captureThrowable(com.googlecode.catchexception.throwable.ThrowingCallable)" class="member-name-link">captureThrowable</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;throwableThrower)</code></div>
 <div class="col-last even-row-color">
-<div class="block">Use it to catch an throwable and to get access to the thrown throwable (for further verifications).</div>
+<div class="block">Capture throwable.</div>
 </div>
 <div class="col-first odd-row-color"><code>static void</code></div>
-<div class="col-second odd-row-color"><span class="type-name-label">CatchThrowable.</span><code><a href="../CatchThrowable.html#catchThrowable(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class)" class="member-name-link">catchThrowable</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor,
- <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link">Throwable</a>&gt;&nbsp;clazz)</code></div>
+<div class="col-second odd-row-color"><span class="type-name-label">CatchThrowable.</span><code><a href="../CatchThrowable.html#catchThrowable(com.googlecode.catchexception.throwable.ThrowingCallable)" class="member-name-link">catchThrowable</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor)</code></div>
 <div class="col-last odd-row-color">
+<div class="block">Use it to catch an throwable and to get access to the thrown throwable (for further verifications).</div>
+</div>
+<div class="col-first even-row-color"><code>static void</code></div>
+<div class="col-second even-row-color"><span class="type-name-label">CatchThrowable.</span><code><a href="../CatchThrowable.html#catchThrowable(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class)" class="member-name-link">catchThrowable</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor,
+ <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link">Throwable</a>&gt;&nbsp;clazz)</code></div>
+<div class="col-last even-row-color">
 <div class="block">Use it to catch an throwable of a specific type and to get access to the thrown throwable (for further
 verifications).</div>
 </div>
-<div class="col-first even-row-color"><code>static void</code></div>
-<div class="col-second even-row-color"><span class="type-name-label">CatchThrowable.</span><code><a href="../CatchThrowable.html#verifyThrowable(com.googlecode.catchexception.throwable.ThrowingCallable)" class="member-name-link">verifyThrowable</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor)</code></div>
+<div class="col-first odd-row-color"><code>private static void</code></div>
+<div class="col-second odd-row-color"><span class="type-name-label">CatchThrowable.</span><code><a href="../CatchThrowable.html#catchThrowable(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class,boolean)" class="member-name-link">catchThrowable</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor,
+ <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link">Throwable</a>&gt;&nbsp;clazz,
+ boolean&nbsp;assertException)</code></div>
+<div class="col-last odd-row-color">
+<div class="block">Catch throwable.</div>
+</div>
+<div class="col-first even-row-color"><code>private static void</code></div>
+<div class="col-second even-row-color"><span class="type-name-label">CatchThrowable.</span><code><a href="../CatchThrowable.html#validateArguments(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class)" class="member-name-link">validateArguments</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor,
+ <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link">Throwable</a>&gt;&nbsp;clazz)</code></div>
 <div class="col-last even-row-color">
+<div class="block">Validate arguments.</div>
+</div>
+<div class="col-first odd-row-color"><code>static void</code></div>
+<div class="col-second odd-row-color"><span class="type-name-label">CatchThrowable.</span><code><a href="../CatchThrowable.html#verifyThrowable(com.googlecode.catchexception.throwable.ThrowingCallable)" class="member-name-link">verifyThrowable</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor)</code></div>
+<div class="col-last odd-row-color">
 <div class="block">Use it to verify that an throwable is thrown and to get access to the thrown throwable (for further
 verifications).</div>
 </div>
-<div class="col-first odd-row-color"><code>static void</code></div>
-<div class="col-second odd-row-color"><span class="type-name-label">CatchThrowable.</span><code><a href="../CatchThrowable.html#verifyThrowable(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class)" class="member-name-link">verifyThrowable</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor,
+<div class="col-first even-row-color"><code>static void</code></div>
+<div class="col-second even-row-color"><span class="type-name-label">CatchThrowable.</span><code><a href="../CatchThrowable.html#verifyThrowable(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class)" class="member-name-link">verifyThrowable</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor,
  <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link">Throwable</a>&gt;&nbsp;clazz)</code></div>
-<div class="col-last odd-row-color">
+<div class="col-last even-row-color">
 <div class="block">Use it to verify that an throwable of specific type is thrown and to get access to the thrown throwable (for
 further verifications).</div>
 </div>

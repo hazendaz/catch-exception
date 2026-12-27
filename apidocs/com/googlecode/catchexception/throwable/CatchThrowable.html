@@ -55,7 +55,13 @@ loadScripts(document, 'script');</script>
 <div class="toc-header">Contents&nbsp;<input type="text" class="filter-input" disabled placeholder="Filter contents (type .)" aria-label="Filter table of contents" autocomplete="off" spellcheck="false"><input type="reset" class="reset-filter" disabled tabindex="-1" value="Reset"></div>
 <ol class="toc-list" tabindex="-1">
 <li><a href="#" tabindex="0">Description</a></li>
+<li><a href="#constructor-summary" tabindex="0">Constructor Summary</a></li>
 <li><a href="#method-summary" tabindex="0">Method Summary</a></li>
+<li><a href="#constructor-detail" tabindex="0">Constructor Details</a>
+<ol class="toc-list">
+<li><a href="#%3Cinit%3E()" tabindex="0">CatchThrowable()</a></li>
+</ol>
+</li>
 <li><a href="#method-detail" tabindex="0">Method Details</a>
 <ol class="toc-list">
 <li><a href="#caughtThrowable()" tabindex="0">caughtThrowable()</a></li>
@@ -64,6 +70,8 @@ loadScripts(document, 'script');</script>
 <li><a href="#verifyThrowable(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class)" tabindex="0">verifyThrowable(ThrowingCallable, Class)</a></li>
 <li><a href="#catchThrowable(com.googlecode.catchexception.throwable.ThrowingCallable)" tabindex="0">catchThrowable(ThrowingCallable)</a></li>
 <li><a href="#catchThrowable(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class)" tabindex="0">catchThrowable(ThrowingCallable, Class)</a></li>
+<li><a href="#catchThrowable(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class,boolean)" tabindex="0">catchThrowable(ThrowingCallable, Class, boolean)</a></li>
+<li><a href="#validateArguments(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class)" tabindex="0">validateArguments(ThrowingCallable, Class)</a></li>
 <li><a href="#resetCaughtThrowable()" tabindex="0">resetCaughtThrowable()</a></li>
 </ol>
 </li>
@@ -87,6 +95,23 @@ loadScripts(document, 'script');</script>
 </section>
 <section class="summary">
 <ul class="summary-list">
+<!-- ======== CONSTRUCTOR SUMMARY ======== -->
+<li>
+<section class="constructor-summary" id="constructor-summary">
+<h2>Constructor Summary</h2>
+<div class="caption"><span>Constructors</span></div>
+<div class="summary-table three-column-summary">
+<div class="table-header col-first">Modifier</div>
+<div class="table-header col-second">Constructor</div>
+<div class="table-header col-last">Description</div>
+<div class="col-first even-row-color"><code>private </code></div>
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">CatchThrowable</a>()</code></div>
+<div class="col-last even-row-color">
+<div class="block">Prevent Instantiation of a new catch exception.</div>
+</div>
+</div>
+</section>
+</li>
 <!-- ========== METHOD SUMMARY =========== -->
 <li>
 <section class="method-summary" id="method-summary">
@@ -110,22 +135,35 @@ loadScripts(document, 'script');</script>
 <div class="block">Use it to catch an throwable of a specific type and to get access to the thrown throwable (for further
 verifications).</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static &lt;T extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link">Throwable</a>&gt;<br>T</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#caughtThrowable()" class="member-name-link">caughtThrowable</a>()</code></div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>private static void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#catchThrowable(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class,boolean)" class="member-name-link">catchThrowable</a><wbr>(<a href="ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor,
+ <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link">Throwable</a>&gt;&nbsp;clazz,
+ boolean&nbsp;assertException)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
+<div class="block">Catch throwable.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static &lt;T extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link">Throwable</a>&gt;<br>T</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#caughtThrowable()" class="member-name-link">caughtThrowable</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
 <div class="block">Returns the throwable caught during the last call on the proxied object in the current thread.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4 method-summary-table-tab6"><code>static &lt;T extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link">Throwable</a>&gt;<br>T</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4 method-summary-table-tab6"><code><a href="#caughtThrowable(java.lang.Class)" class="member-name-link">caughtThrowable</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;T&gt;&nbsp;caughtThrowableType)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4 method-summary-table-tab6">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4 method-summary-table-tab6"><code>static &lt;T extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link">Throwable</a>&gt;<br>T</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4 method-summary-table-tab6"><code><a href="#caughtThrowable(java.lang.Class)" class="member-name-link">caughtThrowable</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;T&gt;&nbsp;caughtThrowableType)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4 method-summary-table-tab6">
 <div class="block"><span class="deprecated-label">Deprecated, for removal: This API element is subject to removal in a future version.</span>
 <div class="deprecation-comment">Use caghtThrowable() instead as the passed argument does nothing</div>
 </div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#resetCaughtThrowable()" class="member-name-link">resetCaughtThrowable</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#resetCaughtThrowable()" class="member-name-link">resetCaughtThrowable</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
 <div class="block">Sets the <a href="#caughtThrowable()"><code>caught throwable</code></a> to null.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>private static void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#validateArguments(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class)" class="member-name-link">validateArguments</a><wbr>(<a href="ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor,
+ <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link">Throwable</a>&gt;&nbsp;clazz)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
+<div class="block">Validate arguments.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#verifyThrowable(com.googlecode.catchexception.throwable.ThrowingCallable)" class="member-name-link">verifyThrowable</a><wbr>(<a href="ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor)</code></div>
@@ -152,6 +190,23 @@ further verifications).</div>
 </section>
 <section class="details">
 <ul class="details-list">
+<!-- ========= CONSTRUCTOR DETAIL ======== -->
+<li>
+<section class="constructor-details" id="constructor-detail">
+<h2>Constructor Details</h2>
+<ul class="member-list">
+<li>
+<section class="detail" id="&lt;init&gt;()">
+<h3>CatchThrowable</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="element-name">CatchThrowable</span>()</div>
+<div class="block">Prevent Instantiation of a new catch exception.</div>
+</div>
+</section>
+</li>
+</ul>
+</section>
+</li>
 <!-- ============ METHOD DETAIL ========== -->
 <li>
 <section class="method-details" id="method-detail">
@@ -276,6 +331,38 @@ will return <code>null</code>.</div>
 <dt>Parameters:</dt>
 <dd><code>actor</code> - The instance that shall be proxied. Must not be <code>null</code>.</dd>
 <dd><code>clazz</code> - The type of the throwable that shall be caught. Must not be <code>null</code>.</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="catchThrowable(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class,boolean)">
+<h3>catchThrowable</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private static</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">catchThrowable</span><wbr><span class="parameters">(<a href="ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor,
+ <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link">Throwable</a>&gt;&nbsp;clazz,
+ boolean&nbsp;assertException)</span></div>
+<div class="block">Catch throwable.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>actor</code> - the actor</dd>
+<dd><code>clazz</code> - the clazz</dd>
+<dd><code>assertException</code> - the assert exception</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="validateArguments(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class)">
+<h3>validateArguments</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private static</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">validateArguments</span><wbr><span class="parameters">(<a href="ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a>&nbsp;actor,
+ <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link">Throwable</a>&gt;&nbsp;clazz)</span></div>
+<div class="block">Validate arguments.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>actor</code> - the actor</dd>
+<dd><code>clazz</code> - the clazz</dd>
 </dl>
 </div>
 </section>

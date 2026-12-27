@@ -78,28 +78,46 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-first">Modifier and Type</div>
 <div class="table-header col-second">Method</div>
 <div class="table-header col-last">Description</div>
-<div class="col-first even-row-color"><code>static void</code></div>
-<div class="col-second even-row-color"><span class="type-name-label">CatchException.</span><code><a href="../CatchException.html#catchException(com.googlecode.catchexception.ThrowingCallable)" class="member-name-link">catchException</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception">ThrowingCallable</a>&nbsp;actor)</code></div>
+<div class="col-first even-row-color"><code>static <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></code></div>
+<div class="col-second even-row-color"><span class="type-name-label">ExceptionCaptor.</span><code><a href="../ExceptionCaptor.html#captureThrowable(com.googlecode.catchexception.ThrowingCallable)" class="member-name-link">captureThrowable</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception">ThrowingCallable</a>&nbsp;exceptionThrower)</code></div>
 <div class="col-last even-row-color">
-<div class="block">Use it to catch an exception and to get access to the thrown exception (for further verifications).</div>
+<div class="block">Capture throwable.</div>
 </div>
 <div class="col-first odd-row-color"><code>static void</code></div>
-<div class="col-second odd-row-color"><span class="type-name-label">CatchException.</span><code><a href="../CatchException.html#catchException(com.googlecode.catchexception.ThrowingCallable,java.lang.Class)" class="member-name-link">catchException</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception">ThrowingCallable</a>&nbsp;actor,
- <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a>&gt;&nbsp;clazz)</code></div>
+<div class="col-second odd-row-color"><span class="type-name-label">CatchException.</span><code><a href="../CatchException.html#catchException(com.googlecode.catchexception.ThrowingCallable)" class="member-name-link">catchException</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception">ThrowingCallable</a>&nbsp;actor)</code></div>
 <div class="col-last odd-row-color">
+<div class="block">Use it to catch an exception and to get access to the thrown exception (for further verifications).</div>
+</div>
+<div class="col-first even-row-color"><code>static void</code></div>
+<div class="col-second even-row-color"><span class="type-name-label">CatchException.</span><code><a href="../CatchException.html#catchException(com.googlecode.catchexception.ThrowingCallable,java.lang.Class)" class="member-name-link">catchException</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception">ThrowingCallable</a>&nbsp;actor,
+ <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a>&gt;&nbsp;clazz)</code></div>
+<div class="col-last even-row-color">
 <div class="block">Use it to catch an exception of a specific type and to get access to the thrown exception (for further
 verifications).</div>
 </div>
-<div class="col-first even-row-color"><code>static void</code></div>
-<div class="col-second even-row-color"><span class="type-name-label">CatchException.</span><code><a href="../CatchException.html#verifyException(com.googlecode.catchexception.ThrowingCallable)" class="member-name-link">verifyException</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception">ThrowingCallable</a>&nbsp;actor)</code></div>
+<div class="col-first odd-row-color"><code>private static void</code></div>
+<div class="col-second odd-row-color"><span class="type-name-label">CatchException.</span><code><a href="../CatchException.html#catchException(com.googlecode.catchexception.ThrowingCallable,java.lang.Class,boolean)" class="member-name-link">catchException</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception">ThrowingCallable</a>&nbsp;actor,
+ <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a>&gt;&nbsp;clazz,
+ boolean&nbsp;assertException)</code></div>
+<div class="col-last odd-row-color">
+<div class="block">Catch exception.</div>
+</div>
+<div class="col-first even-row-color"><code>private static void</code></div>
+<div class="col-second even-row-color"><span class="type-name-label">CatchException.</span><code><a href="../CatchException.html#validateArguments(com.googlecode.catchexception.ThrowingCallable,java.lang.Class)" class="member-name-link">validateArguments</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception">ThrowingCallable</a>&nbsp;actor,
+ <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a>&gt;&nbsp;clazz)</code></div>
 <div class="col-last even-row-color">
+<div class="block">Validate arguments.</div>
+</div>
+<div class="col-first odd-row-color"><code>static void</code></div>
+<div class="col-second odd-row-color"><span class="type-name-label">CatchException.</span><code><a href="../CatchException.html#verifyException(com.googlecode.catchexception.ThrowingCallable)" class="member-name-link">verifyException</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception">ThrowingCallable</a>&nbsp;actor)</code></div>
+<div class="col-last odd-row-color">
 <div class="block">Use it to verify that an exception is thrown and to get access to the thrown exception (for further
 verifications).</div>
 </div>
-<div class="col-first odd-row-color"><code>static void</code></div>
-<div class="col-second odd-row-color"><span class="type-name-label">CatchException.</span><code><a href="../CatchException.html#verifyException(com.googlecode.catchexception.ThrowingCallable,java.lang.Class)" class="member-name-link">verifyException</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception">ThrowingCallable</a>&nbsp;actor,
+<div class="col-first even-row-color"><code>static void</code></div>
+<div class="col-second even-row-color"><span class="type-name-label">CatchException.</span><code><a href="../CatchException.html#verifyException(com.googlecode.catchexception.ThrowingCallable,java.lang.Class)" class="member-name-link">verifyException</a><wbr>(<a href="../ThrowingCallable.html" title="interface in com.googlecode.catchexception">ThrowingCallable</a>&nbsp;actor,
  <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a>&gt;&nbsp;clazz)</code></div>
-<div class="col-last odd-row-color">
+<div class="col-last even-row-color">
 <div class="block">Use it to verify that an exception of specific type is thrown and to get access to the thrown exception (for
 further verifications).</div>
 </div>

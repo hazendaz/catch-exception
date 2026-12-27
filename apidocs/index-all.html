@@ -50,7 +50,7 @@ loadScripts(document, 'script');</script>
 <div class="header">
 <h1>Index</h1>
 </div>
-<a href="#I:B">B</a>&nbsp;<a href="#I:C">C</a>&nbsp;<a href="#I:D">D</a>&nbsp;<a href="#I:H">H</a>&nbsp;<a href="#I:M">M</a>&nbsp;<a href="#I:P">P</a>&nbsp;<a href="#I:R">R</a>&nbsp;<a href="#I:T">T</a>&nbsp;<a href="#I:V">V</a>&nbsp;<a href="#I:W">W</a>&nbsp;<br><a href="allclasses-index.html">All&nbsp;Classes&nbsp;and&nbsp;Interfaces</a><span class="vertical-separator">|</span><a href="allpackages-index.html">All&nbsp;Packages</a><span class="vertical-separator">|</span><a href="serialized-form.html">Serialized&nbsp;Form</a>
+<a href="#I:B">B</a>&nbsp;<a href="#I:C">C</a>&nbsp;<a href="#I:D">D</a>&nbsp;<a href="#I:E">E</a>&nbsp;<a href="#I:G">G</a>&nbsp;<a href="#I:H">H</a>&nbsp;<a href="#I:M">M</a>&nbsp;<a href="#I:P">P</a>&nbsp;<a href="#I:R">R</a>&nbsp;<a href="#I:S">S</a>&nbsp;<a href="#I:T">T</a>&nbsp;<a href="#I:V">V</a>&nbsp;<a href="#I:W">W</a>&nbsp;<br><a href="allclasses-index.html">All&nbsp;Classes&nbsp;and&nbsp;Interfaces</a><span class="vertical-separator">|</span><a href="allpackages-index.html">All&nbsp;Packages</a><span class="vertical-separator">|</span><a href="constant-values.html">Constant&nbsp;Field&nbsp;Values</a><span class="vertical-separator">|</span><a href="serialized-form.html">Serialized&nbsp;Form</a>
 <h2 class="title" id="I:B">B</h2>
 <dl class="index">
 <dt><a href="com/googlecode/catchexception/throwable/apis/BDDCatchThrowable.html" class="type-name-link" title="class in com.googlecode.catchexception.throwable.apis">BDDCatchThrowable</a> - Class in <a href="com/googlecode/catchexception/throwable/apis/package-summary.html">com.googlecode.catchexception.throwable.apis</a></dt>
@@ -59,13 +59,19 @@ loadScripts(document, 'script');</script>
 throwables (<i>given/when/then</i>).</div>
 </dd>
 <dt><a href="com/googlecode/catchexception/throwable/apis/BDDCatchThrowable.html#%3Cinit%3E()" class="member-name-link">BDDCatchThrowable()</a> - Constructor for class com.googlecode.catchexception.throwable.apis.<a href="com/googlecode/catchexception/throwable/apis/BDDCatchThrowable.html" title="class in com.googlecode.catchexception.throwable.apis">BDDCatchThrowable</a></dt>
-<dd>&nbsp;</dd>
+<dd>
+<div class="block">Instantiates a new bdd catch throwable.</div>
+</dd>
 </dl>
 <h2 class="title" id="I:C">C</h2>
 <dl class="index">
 <dt><a href="com/googlecode/catchexception/throwable/ThrowingCallable.html#call()" class="member-name-link">call()</a> - Method in interface com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/ThrowingCallable.html" title="interface in com.googlecode.catchexception.throwable">ThrowingCallable</a></dt>
 <dd>
 <div class="block">Call.</div>
+</dd>
+<dt><a href="com/googlecode/catchexception/throwable/ThrowableCaptor.html#captureThrowable(com.googlecode.catchexception.throwable.ThrowingCallable)" class="member-name-link">captureThrowable(ThrowingCallable)</a> - Static method in class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/ThrowableCaptor.html" title="class in com.googlecode.catchexception.throwable">ThrowableCaptor</a></dt>
+<dd>
+<div class="block">Capture throwable.</div>
 </dd>
 <dt><a href="com/googlecode/catchexception/throwable/CatchThrowable.html#catchThrowable(com.googlecode.catchexception.throwable.ThrowingCallable)" class="member-name-link">catchThrowable(ThrowingCallable)</a> - Static method in class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/CatchThrowable.html" title="class in com.googlecode.catchexception.throwable">CatchThrowable</a></dt>
 <dd>
@@ -76,13 +82,37 @@ throwables (<i>given/when/then</i>).</div>
 <div class="block">Use it to catch an throwable of a specific type and to get access to the thrown throwable (for further
 verifications).</div>
 </dd>
+<dt><a href="com/googlecode/catchexception/throwable/CatchThrowable.html#catchThrowable(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class,boolean)" class="member-name-link">catchThrowable(ThrowingCallable, Class, boolean)</a> - Static method in class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/CatchThrowable.html" title="class in com.googlecode.catchexception.throwable">CatchThrowable</a></dt>
+<dd>
+<div class="block">Catch throwable.</div>
+</dd>
 <dt><a href="com/googlecode/catchexception/throwable/CatchThrowable.html" class="type-name-link" title="class in com.googlecode.catchexception.throwable">CatchThrowable</a> - Class in <a href="com/googlecode/catchexception/throwable/package-summary.html">com.googlecode.catchexception.throwable</a></dt>
 <dd>
 <div class="block">The Class CatchThrowable.</div>
 </dd>
+<dt><a href="com/googlecode/catchexception/throwable/CatchThrowable.html#%3Cinit%3E()" class="member-name-link">CatchThrowable()</a> - Constructor for class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/CatchThrowable.html" title="class in com.googlecode.catchexception.throwable">CatchThrowable</a></dt>
+<dd>
+<div class="block">Prevent Instantiation of a new catch exception.</div>
+</dd>
 <dt><a href="com/googlecode/catchexception/throwable/apis/CatchThrowableHamcrestMatchers.html" class="type-name-link" title="class in com.googlecode.catchexception.throwable.apis">CatchThrowableHamcrestMatchers</a> - Class in <a href="com/googlecode/catchexception/throwable/apis/package-summary.html">com.googlecode.catchexception.throwable.apis</a></dt>
 <dd>
 <div class="block">Provides some Hamcrest <code>matchers</code> to match some <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html" title="class or interface in java.lang" class="external-link"><code>throwable</code></a> properties.</div>
+</dd>
+<dt><a href="com/googlecode/catchexception/throwable/apis/CatchThrowableHamcrestMatchers.html#%3Cinit%3E()" class="member-name-link">CatchThrowableHamcrestMatchers()</a> - Constructor for class com.googlecode.catchexception.throwable.apis.<a href="com/googlecode/catchexception/throwable/apis/CatchThrowableHamcrestMatchers.html" title="class in com.googlecode.catchexception.throwable.apis">CatchThrowableHamcrestMatchers</a></dt>
+<dd>
+<div class="block">Prevent Instantiation of a new catch throwable hamcrest matchers.</div>
+</dd>
+<dt><a href="com/googlecode/catchexception/throwable/apis/CatchThrowableUtils.html" class="type-name-link" title="class in com.googlecode.catchexception.throwable.apis">CatchThrowableUtils</a> - Class in <a href="com/googlecode/catchexception/throwable/apis/package-summary.html">com.googlecode.catchexception.throwable.apis</a></dt>
+<dd>
+<div class="block">The Class CatchThrowableUtils.</div>
+</dd>
+<dt><a href="com/googlecode/catchexception/throwable/apis/CatchThrowableUtils.html#%3Cinit%3E()" class="member-name-link">CatchThrowableUtils()</a> - Constructor for class com.googlecode.catchexception.throwable.apis.<a href="com/googlecode/catchexception/throwable/apis/CatchThrowableUtils.html" title="class in com.googlecode.catchexception.throwable.apis">CatchThrowableUtils</a></dt>
+<dd>
+<div class="block">Prevent Instantiation of a new catch throable utils.</div>
+</dd>
+<dt><a href="com/googlecode/catchexception/throwable/ThrowableHolder.html#caughtThrowable" class="member-name-link">caughtThrowable</a> - Static variable in class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/ThrowableHolder.html" title="class in com.googlecode.catchexception.throwable">ThrowableHolder</a></dt>
+<dd>
+<div class="block">The container for the most recently caught throwable.</div>
 </dd>
 <dt><a href="com/googlecode/catchexception/throwable/apis/BDDCatchThrowable.html#caughtThrowable()" class="member-name-link">caughtThrowable()</a> - Static method in class com.googlecode.catchexception.throwable.apis.<a href="com/googlecode/catchexception/throwable/apis/BDDCatchThrowable.html" title="class in com.googlecode.catchexception.throwable.apis">BDDCatchThrowable</a></dt>
 <dd>
@@ -128,6 +158,32 @@ verifications).</div>
 <dd>&nbsp;</dd>
 <dt><a href="com/googlecode/catchexception/throwable/apis/internal/hamcrest/ThrowableNoCauseMatcher.html#describeTo(org.hamcrest.Description)" class="member-name-link">describeTo(Description)</a> - Method in class com.googlecode.catchexception.throwable.apis.internal.hamcrest.<a href="com/googlecode/catchexception/throwable/apis/internal/hamcrest/ThrowableNoCauseMatcher.html" title="class in com.googlecode.catchexception.throwable.apis.internal.hamcrest">ThrowableNoCauseMatcher</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="com/googlecode/catchexception/throwable/ExceptionUtil.html#doSneakyThrow(java.lang.Throwable)" class="member-name-link">doSneakyThrow(Throwable)</a> - Static method in class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/ExceptionUtil.html" title="class in com.googlecode.catchexception.throwable">ExceptionUtil</a></dt>
+<dd>
+<div class="block">Do sneaky throw.</div>
+</dd>
+</dl>
+<h2 class="title" id="I:E">E</h2>
+<dl class="index">
+<dt><a href="com/googlecode/catchexception/throwable/ExceptionUtil.html" class="type-name-link" title="class in com.googlecode.catchexception.throwable">ExceptionUtil</a> - Class in <a href="com/googlecode/catchexception/throwable/package-summary.html">com.googlecode.catchexception.throwable</a></dt>
+<dd>
+<div class="block">Code borrowed from famous Spock Framework.</div>
+</dd>
+<dt><a href="com/googlecode/catchexception/throwable/ExceptionUtil.html#%3Cinit%3E()" class="member-name-link">ExceptionUtil()</a> - Constructor for class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/ExceptionUtil.html" title="class in com.googlecode.catchexception.throwable">ExceptionUtil</a></dt>
+<dd>
+<div class="block">Prevent Instantiation of a new exception util.</div>
+</dd>
+<dt><a href="com/googlecode/catchexception/throwable/apis/internal/hamcrest/ThrowableMessageMatcher.html#expectedMessageMatcher" class="member-name-link">expectedMessageMatcher</a> - Variable in class com.googlecode.catchexception.throwable.apis.internal.hamcrest.<a href="com/googlecode/catchexception/throwable/apis/internal/hamcrest/ThrowableMessageMatcher.html" title="class in com.googlecode.catchexception.throwable.apis.internal.hamcrest">ThrowableMessageMatcher</a></dt>
+<dd>
+<div class="block">The string matcher that shall match throwable message.</div>
+</dd>
+</dl>
+<h2 class="title" id="I:G">G</h2>
+<dl class="index">
+<dt><a href="com/googlecode/catchexception/throwable/ThrowableHolder.html#get()" class="member-name-link">get()</a> - Static method in class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/ThrowableHolder.html" title="class in com.googlecode.catchexception.throwable">ThrowableHolder</a></dt>
+<dd>
+<div class="block">Gets the.</div>
+</dd>
 </dl>
 <h2 class="title" id="I:H">H</h2>
 <dl class="index">
@@ -160,7 +216,9 @@ verifications).</div>
 <div class="block">The Class Placeholder.</div>
 </dd>
 <dt><a href="com/googlecode/catchexception/throwable/matcher/Placeholder.html#%3Cinit%3E()" class="member-name-link">Placeholder()</a> - Constructor for class com.googlecode.catchexception.throwable.matcher.<a href="com/googlecode/catchexception/throwable/matcher/Placeholder.html" title="class in com.googlecode.catchexception.throwable.matcher">Placeholder</a></dt>
-<dd>&nbsp;</dd>
+<dd>
+<div class="block">Instantiates a new placeholder.</div>
+</dd>
 </dl>
 <h2 class="title" id="I:R">R</h2>
 <dl class="index">
@@ -169,11 +227,46 @@ verifications).</div>
 <div class="block">Sets the <a href="com/googlecode/catchexception/throwable/CatchThrowable.html#caughtThrowable()"><code>caught throwable</code></a> to null.</div>
 </dd>
 </dl>
+<h2 class="title" id="I:S">S</h2>
+<dl class="index">
+<dt><a href="com/googlecode/catchexception/throwable/ThrowableNotThrownAssertionError.html#serialVersionUID" class="member-name-link">serialVersionUID</a> - Static variable in exception class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/ThrowableNotThrownAssertionError.html" title="class in com.googlecode.catchexception.throwable">ThrowableNotThrownAssertionError</a></dt>
+<dd>
+<div class="block">See <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/io/Serializable.html" title="class or interface in java.io" class="external-link"><code>Serializable</code></a>.</div>
+</dd>
+<dt><a href="com/googlecode/catchexception/throwable/ThrowableHolder.html#set(E)" class="member-name-link">set(E)</a> - Static method in class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/ThrowableHolder.html" title="class in com.googlecode.catchexception.throwable">ThrowableHolder</a></dt>
+<dd>
+<div class="block">Saves the given throwable in <a href="com/googlecode/catchexception/throwable/ThrowableHolder.html#caughtThrowable"><code>ThrowableHolder.caughtThrowable</code></a>.</div>
+</dd>
+<dt><a href="com/googlecode/catchexception/throwable/ExceptionUtil.html#sneakyThrow(java.lang.Throwable)" class="member-name-link">sneakyThrow(Throwable)</a> - Static method in class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/ExceptionUtil.html" title="class in com.googlecode.catchexception.throwable">ExceptionUtil</a></dt>
+<dd>
+<div class="block">Allows to throw an unchecked exception without declaring it in a throws clause.</div>
+</dd>
+</dl>
 <h2 class="title" id="I:T">T</h2>
 <dl class="index">
 <dt><a href="com/googlecode/catchexception/throwable/apis/BDDCatchThrowable.html#thenThrown(java.lang.Class)" class="member-name-link">thenThrown(Class)</a> - Static method in class com.googlecode.catchexception.throwable.apis.<a href="com/googlecode/catchexception/throwable/apis/BDDCatchThrowable.html" title="class in com.googlecode.catchexception.throwable.apis">BDDCatchThrowable</a></dt>
 <dd>
 <div class="block">Throws an assertion if no throwable is thrown or if an throwable of an unexpected type is thrown.</div>
+</dd>
+<dt><a href="com/googlecode/catchexception/throwable/apis/CatchThrowableUtils.html#thenThrown(java.lang.Class)" class="member-name-link">thenThrown(Class)</a> - Static method in class com.googlecode.catchexception.throwable.apis.<a href="com/googlecode/catchexception/throwable/apis/CatchThrowableUtils.html" title="class in com.googlecode.catchexception.throwable.apis">CatchThrowableUtils</a></dt>
+<dd>
+<div class="block">Then thrown.</div>
+</dd>
+<dt><a href="com/googlecode/catchexception/throwable/ThrowableCaptor.html" class="type-name-link" title="class in com.googlecode.catchexception.throwable">ThrowableCaptor</a> - Class in <a href="com/googlecode/catchexception/throwable/package-summary.html">com.googlecode.catchexception.throwable</a></dt>
+<dd>
+<div class="block">The Class ThrowableCaptor.</div>
+</dd>
+<dt><a href="com/googlecode/catchexception/throwable/ThrowableCaptor.html#%3Cinit%3E()" class="member-name-link">ThrowableCaptor()</a> - Constructor for class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/ThrowableCaptor.html" title="class in com.googlecode.catchexception.throwable">ThrowableCaptor</a></dt>
+<dd>
+<div class="block">Prevent Instantiation of a new throwable captor.</div>
+</dd>
+<dt><a href="com/googlecode/catchexception/throwable/ThrowableHolder.html" class="type-name-link" title="class in com.googlecode.catchexception.throwable">ThrowableHolder</a> - Class in <a href="com/googlecode/catchexception/throwable/package-summary.html">com.googlecode.catchexception.throwable</a></dt>
+<dd>
+<div class="block">Holds a caught throwable <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/ThreadLocal.html" title="class or interface in java.lang" class="external-link"><code>per Thread</code></a>.</div>
+</dd>
+<dt><a href="com/googlecode/catchexception/throwable/ThrowableHolder.html#%3Cinit%3E()" class="member-name-link">ThrowableHolder()</a> - Constructor for class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/ThrowableHolder.html" title="class in com.googlecode.catchexception.throwable">ThrowableHolder</a></dt>
+<dd>
+<div class="block">Prevent Instantiation of a new throwable holder.</div>
 </dd>
 <dt><a href="com/googlecode/catchexception/throwable/apis/internal/hamcrest/ThrowableMessageMatcher.html" class="type-name-link" title="class in com.googlecode.catchexception.throwable.apis.internal.hamcrest">ThrowableMessageMatcher&lt;T&gt;</a> - Class in <a href="com/googlecode/catchexception/throwable/apis/internal/hamcrest/package-summary.html">com.googlecode.catchexception.throwable.apis.internal.hamcrest</a></dt>
 <dd>
@@ -192,7 +285,9 @@ verifications).</div>
 <div class="block">Creates a <code>matcher</code> that matches an throwable that has no <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Throwable.html#getCause()" title="class or interface in java.lang" class="external-link"><code>cause</code></a>.</div>
 </dd>
 <dt><a href="com/googlecode/catchexception/throwable/apis/internal/hamcrest/ThrowableNoCauseMatcher.html#%3Cinit%3E()" class="member-name-link">ThrowableNoCauseMatcher()</a> - Constructor for class com.googlecode.catchexception.throwable.apis.internal.hamcrest.<a href="com/googlecode/catchexception/throwable/apis/internal/hamcrest/ThrowableNoCauseMatcher.html" title="class in com.googlecode.catchexception.throwable.apis.internal.hamcrest">ThrowableNoCauseMatcher</a></dt>
-<dd>&nbsp;</dd>
+<dd>
+<div class="block">Instantiates a new throwable no cause matcher.</div>
+</dd>
 <dt><a href="com/googlecode/catchexception/throwable/ThrowableNotThrownAssertionError.html" class="type-name-link" title="class in com.googlecode.catchexception.throwable">ThrowableNotThrownAssertionError</a> - Exception Class in <a href="com/googlecode/catchexception/throwable/package-summary.html">com.googlecode.catchexception.throwable</a></dt>
 <dd>
 <div class="block">Thrown if a method has not thrown an throwable of the expected type.</div>
@@ -212,6 +307,10 @@ verifications).</div>
 </dl>
 <h2 class="title" id="I:V">V</h2>
 <dl class="index">
+<dt><a href="com/googlecode/catchexception/throwable/CatchThrowable.html#validateArguments(com.googlecode.catchexception.throwable.ThrowingCallable,java.lang.Class)" class="member-name-link">validateArguments(ThrowingCallable, Class)</a> - Static method in class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/CatchThrowable.html" title="class in com.googlecode.catchexception.throwable">CatchThrowable</a></dt>
+<dd>
+<div class="block">Validate arguments.</div>
+</dd>
 <dt><a href="com/googlecode/catchexception/throwable/CatchThrowable.html#verifyThrowable(com.googlecode.catchexception.throwable.ThrowingCallable)" class="member-name-link">verifyThrowable(ThrowingCallable)</a> - Static method in class com.googlecode.catchexception.throwable.<a href="com/googlecode/catchexception/throwable/CatchThrowable.html" title="class in com.googlecode.catchexception.throwable">CatchThrowable</a></dt>
 <dd>
 <div class="block">Use it to verify that an throwable is thrown and to get access to the thrown throwable (for further
@@ -230,7 +329,7 @@ further verifications).</div>
 <div class="block">When.</div>
 </dd>
 </dl>
-<a href="#I:B">B</a>&nbsp;<a href="#I:C">C</a>&nbsp;<a href="#I:D">D</a>&nbsp;<a href="#I:H">H</a>&nbsp;<a href="#I:M">M</a>&nbsp;<a href="#I:P">P</a>&nbsp;<a href="#I:R">R</a>&nbsp;<a href="#I:T">T</a>&nbsp;<a href="#I:V">V</a>&nbsp;<a href="#I:W">W</a>&nbsp;<br><a href="allclasses-index.html">All&nbsp;Classes&nbsp;and&nbsp;Interfaces</a><span class="vertical-separator">|</span><a href="allpackages-index.html">All&nbsp;Packages</a><span class="vertical-separator">|</span><a href="serialized-form.html">Serialized&nbsp;Form</a>
+<a href="#I:B">B</a>&nbsp;<a href="#I:C">C</a>&nbsp;<a href="#I:D">D</a>&nbsp;<a href="#I:E">E</a>&nbsp;<a href="#I:G">G</a>&nbsp;<a href="#I:H">H</a>&nbsp;<a href="#I:M">M</a>&nbsp;<a href="#I:P">P</a>&nbsp;<a href="#I:R">R</a>&nbsp;<a href="#I:S">S</a>&nbsp;<a href="#I:T">T</a>&nbsp;<a href="#I:V">V</a>&nbsp;<a href="#I:W">W</a>&nbsp;<br><a href="allclasses-index.html">All&nbsp;Classes&nbsp;and&nbsp;Interfaces</a><span class="vertical-separator">|</span><a href="allpackages-index.html">All&nbsp;Packages</a><span class="vertical-separator">|</span><a href="constant-values.html">Constant&nbsp;Field&nbsp;Values</a><span class="vertical-separator">|</span><a href="serialized-form.html">Serialized&nbsp;Form</a>
 <footer>
 <hr>
 <p class="legal-copy"><small>Copyright &#169; 2011&#x2013;2026 <a href="https://github.com/hazendaz/">hazendaz</a>. All rights reserved.</small></p>
